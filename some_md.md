@@ -2,6 +2,8 @@
 
 Krótki opis projektu — co robi, po co istnieje i dlaczego jest fajny.
 
+Mała zmiana!!
+
 ---
 
 ## 📸 Podgląd
